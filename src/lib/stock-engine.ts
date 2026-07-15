@@ -152,6 +152,8 @@ export function normalizeSymbol(symbol: string) {
   return SYMBOL_ALIASES[cleaned] ?? cleaned;
 }
 
+export const normalizeIndianSymbol = normalizeSymbol;
+
 export function getStockMeta(symbol: string) {
   const normalized = normalizeSymbol(symbol);
   return (
